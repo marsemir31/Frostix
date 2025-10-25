@@ -1,0 +1,214 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #222;
+  background-color: #fff;
+}
+
+/* --- АНИМИРОВАННЫЙ ГРАДИЕНТ --- */
+header {
+  background: linear-gradient(270deg, #00e0e0, #00f5b8, #00b3ff, #00f59f);
+  background-size: 600% 600%;
+  animation: gradientShift 10s ease infinite;
+  padding: 10px 20px;
+  text-align: center;
+  color: #000;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.logo {
+  width: 120px;
+  height: auto;
+}
+
+/* --- Навигация --- */
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  background-color: rgba(255, 255, 255, 0.4);
+  color: #0044ff;
+  transform: scale(1.1);
+}
+
+/* --- Контакты и кнопка --- */
+.phone {
+  color: #000;
+  font-weight: bold;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.phone:hover {
+  color: #0044ff;
+}
+
+.btn-call {
+  background: blue;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-left: 10px;
+  transition: all 0.3s ease;
+}
+
+.btn-call:hover {
+  background: #0026ff;
+  transform: scale(1.1);
+}
+
+.subheader {
+  font-size: 1.2em;
+  color: #2b00ff;
+  margin-top: 10px;
+}
+
+/* --- Частые неисправности --- */
+.problems {
+  background-color: #f8f8f8;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.problem-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+.problem-item {
+  width: 180px;
+}
+
+.problem-item .icon {
+  width: 60px;
+  height: 60px;
+}
+
+.problem-item p {
+  font-weight: bold;
+}
+
+.problem-item span {
+  font-size: 0.9em;
+  color: gray;
+}
+
+/* --- Почему доверяют --- */
+.trust {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.trust-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 60px;
+  margin-top: 20px;
+}
+
+/* --- Диагностика --- */
+.diagnostics {
+  background-color: #eee;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.diag-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+.btn-diagnose {
+  background: blue;
+  color: white;
+  padding: 15px 25px;
+  font-size: 1em;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-diagnose:hover {
+  background: #0026ff;
+  transform: scale(1.1);
+}
+
+.fridge-img {
+  width: 200px;
+  height: auto;
+}
+
+/* --- Отзывы --- */
+.reviews {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.like-icon {
+  width: 40px;
+  height: 30px;
+  vertical-align: middle;
+  margin-right: 20px;
+}
+
+.review-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.review {
+  width: 280px;
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: left;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+/* --- Подвал --- */
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 30px 10px;
+  font-size: 0.9em;
+}
+
+footer a {
+  color: #00e0e0;
+  text-decoration: none;
+}
